@@ -1,46 +1,5 @@
 [
   {
-    "id": "ozola-parketa-limesana-un-ellosana",
-    "title": "Ozola parketa ieklāšana un eļļošana",
-    "summary": "No pamatnes sagatavošanas līdz pilnībā pielīmētam ozola parketam un apstrādei ar cietā vaska eļļu.",
-    "description": "Veikta pamatnes sagatavošana un izlīdzināšana, pēc tam dabīga ozolkoka parkets pilnībā pielīmēts pie sagatavotās pamatnes. Rūpīgi izveidots parketa savienojums ar flīžu segumu. Noslēgumā parkets apstrādāts ar cietā vaska eļļu, izceļot koka dabisko rakstu un nodrošinot papildu virsmas aizsardzību. Fotogrāfijās redzama darbu secība — sagatavotā pamatne, parketa līmēšana, ieklātais segums un eļļas uzklāšana.",
-    "categories": [
-      "Parkets"
-    ],
-    "published": true,
-    "cover": "/images/projects/ozola-parketa-limesana-un-ellosana/IMG_20261027_180523.jpg",
-    "photos": [
-      {
-        "src": "/images/projects/ozola-parketa-limesana-un-ellosana/IMG_20261026_091140.jpg",
-        "alt": "Sagatavota un lokāli izlīdzināta pamatne pirms parketa ieklāšanas"
-      },
-      {
-        "src": "/images/projects/ozola-parketa-limesana-un-ellosana/IMG_20261026_105324.jpg",
-        "alt": "Ozola parketa līmēšana pie sagatavotās pamatnes"
-      },
-      {
-        "src": "/images/projects/ozola-parketa-limesana-un-ellosana/IMG_20261026_112009.jpg",
-        "alt": "Parketa dēļu ieklāšanas process telpā"
-      },
-      {
-        "src": "/images/projects/ozola-parketa-limesana-un-ellosana/IMG_20261027_180523.jpg",
-        "alt": "Ieklātā ozola parketa kopskats pirms apstrādes ar cietā vaska eļļu"
-      },
-      {
-        "src": "/images/projects/ozola-parketa-limesana-un-ellosana/IMG_20261027_180600.jpg",
-        "alt": "Ozola parketa savienojums ar flīžu segumu"
-      },
-      {
-        "src": "/images/projects/ozola-parketa-limesana-un-ellosana/IMG_20261027_185127.jpg",
-        "alt": "Ozola parketa apstrāde ar cietā vaska eļļu"
-      },
-      {
-        "src": "/images/projects/ozola-parketa-limesana-un-ellosana/IMG_20261027_185604.jpg",
-        "alt": "Ozola parketa virsma pēc cietā vaska eļļas uzklāšanas"
-      }
-    ]
-  },
-  {
     "id": "ozola-parkets-24cm",
     "title": "Ozola parketa ieklāšana un grīdlīstu apdare",
     "summary": "24 cm plats divslāņu ozola parkets un baltas grīdlīstes.",
@@ -87,6 +46,96 @@
       {
         "src": "/images/projects/ozola-parkets-24cm/IMG_20261008_111238.webp",
         "alt": "Gatavais parkets un baltās grīdlīstes"
+      }
+    ]
+  },
+  {
+    "id": "gridlistu-montaza-un-suvju-apdare",
+    "title": "Grīdlīstu montāža un šuvju apdare",
+    "summary": "Baltu grīdlīstu montāža ar aizpildītām ēnas šuvēm un rūpīgi apstrādātiem savienojumiem.",
+    "description": "Klients vēlējās aizpildīt ēnas šuves gan starp grīdlīsti un sienu, gan starp grīdlīsti un grīdas segumu. Pēc grīdlīstu montāžas apstrādātas un piekrāsotas savienojumu un naglu vietas, lai iegūtu vienmērīgu un glītu apdari. Attēlos redzami stūru savienojumi, grīdlīstu posmi un apdares detaļas pie ozola toņa grīdas.",
+    "categories": [
+      "Grīdlīstes"
+    ],
+    "published": true,
+    "cover": "/images/projects/gridlistu-montaza-un-suvju-apdare/04.webp",
+    "photos": [
+      {
+        "src": "/images/projects/gridlistu-montaza-un-suvju-apdare/01.webp",
+        "alt": "Grīdlīstes savienojums pie sienas stūra pirms noslēdzošās apdares"
+      },
+      {
+        "src": "/images/projects/gridlistu-montaza-un-suvju-apdare/02.webp",
+        "alt": "Baltas grīdlīstes stūra savienojums pie koka grīdas"
+      },
+      {
+        "src": "/images/projects/gridlistu-montaza-un-suvju-apdare/03.webp",
+        "alt": "Grīdlīstes kopskats gar sienu un telpas stūrī"
+      },
+      {
+        "src": "/images/projects/gridlistu-montaza-un-suvju-apdare/04.webp",
+        "alt": "Pabeigta balta grīdlīste gar sienu pie koka grīdas"
+      },
+      {
+        "src": "/images/projects/gridlistu-montaza-un-suvju-apdare/05.webp",
+        "alt": "Grīdlīstes savienojums un naglu vietas pirms piekrāsošanas"
+      },
+      {
+        "src": "/images/projects/gridlistu-montaza-un-suvju-apdare/06.webp",
+        "alt": "Balta grīdlīste gar sienu pie ozola toņa grīdas"
+      },
+      {
+        "src": "/images/projects/gridlistu-montaza-un-suvju-apdare/07.webp",
+        "alt": "Aizpildīta šuve starp balto grīdlīsti, sienu un grīdas segumu"
+      },
+      {
+        "src": "/images/projects/gridlistu-montaza-un-suvju-apdare/08.webp",
+        "alt": "Apstrādāts grīdlīstu stūra savienojums pie kolonnas"
+      },
+      {
+        "src": "/images/projects/gridlistu-montaza-un-suvju-apdare/09.webp",
+        "alt": "Pabeigta grīdlīstu apdare gar sienu un koka grīdu"
+      }
+    ]
+  },
+  {
+    "id": "ozola-parketa-limesana-un-ellosana",
+    "title": "Ozola parketa ieklāšana un eļļošana",
+    "summary": "No pamatnes sagatavošanas līdz pilnībā pielīmētam ozola parketam un apstrādei ar cietā vaska eļļu.",
+    "description": "Veikta pamatnes sagatavošana un izlīdzināšana, pēc tam dabīga ozolkoka parkets pilnībā pielīmēts pie sagatavotās pamatnes. Rūpīgi izveidots parketa savienojums ar flīžu segumu. Noslēgumā parkets apstrādāts ar cietā vaska eļļu, izceļot koka dabisko rakstu un nodrošinot papildu virsmas aizsardzību. Fotogrāfijās redzama darbu secība — sagatavotā pamatne, parketa līmēšana, ieklātais segums un eļļas uzklāšana.",
+    "categories": [
+      "Parkets"
+    ],
+    "published": true,
+    "cover": "/images/projects/ozola-parketa-limesana-un-ellosana/IMG_20261027_180523.jpg",
+    "photos": [
+      {
+        "src": "/images/projects/ozola-parketa-limesana-un-ellosana/IMG_20261026_091140.jpg",
+        "alt": "Sagatavota un lokāli izlīdzināta pamatne pirms parketa ieklāšanas"
+      },
+      {
+        "src": "/images/projects/ozola-parketa-limesana-un-ellosana/IMG_20261026_105324.jpg",
+        "alt": "Ozola parketa līmēšana pie sagatavotās pamatnes"
+      },
+      {
+        "src": "/images/projects/ozola-parketa-limesana-un-ellosana/IMG_20261026_112009.jpg",
+        "alt": "Parketa dēļu ieklāšanas process telpā"
+      },
+      {
+        "src": "/images/projects/ozola-parketa-limesana-un-ellosana/IMG_20261027_180523.jpg",
+        "alt": "Ieklātā ozola parketa kopskats pirms apstrādes ar cietā vaska eļļu"
+      },
+      {
+        "src": "/images/projects/ozola-parketa-limesana-un-ellosana/IMG_20261027_180600.jpg",
+        "alt": "Ozola parketa savienojums ar flīžu segumu"
+      },
+      {
+        "src": "/images/projects/ozola-parketa-limesana-un-ellosana/IMG_20261027_185127.jpg",
+        "alt": "Ozola parketa apstrāde ar cietā vaska eļļu"
+      },
+      {
+        "src": "/images/projects/ozola-parketa-limesana-un-ellosana/IMG_20261027_185604.jpg",
+        "alt": "Ozola parketa virsma pēc cietā vaska eļļas uzklāšanas"
       }
     ]
   },
@@ -163,55 +212,6 @@
       {
         "src": "/images/projects/francu-skujinas-parkets/07.webp",
         "alt": "Franču skujiņas parketa savienojums pie sliekšņa"
-      }
-    ]
-  },
-  {
-    "id": "gridlistu-montaza-un-suvju-apdare",
-    "title": "Grīdlīstu montāža un šuvju apdare",
-    "summary": "Baltu grīdlīstu montāža ar aizpildītām ēnas šuvēm un rūpīgi apstrādātiem savienojumiem.",
-    "description": "Klients vēlējās aizpildīt ēnas šuves gan starp grīdlīsti un sienu, gan starp grīdlīsti un grīdas segumu. Pēc grīdlīstu montāžas apstrādātas un piekrāsotas savienojumu un naglu vietas, lai iegūtu vienmērīgu un glītu apdari. Attēlos redzami stūru savienojumi, grīdlīstu posmi un apdares detaļas pie ozola toņa grīdas.",
-    "categories": [
-      "Grīdlīstes"
-    ],
-    "published": true,
-    "cover": "/images/projects/gridlistu-montaza-un-suvju-apdare/04.webp",
-    "photos": [
-      {
-        "src": "/images/projects/gridlistu-montaza-un-suvju-apdare/01.webp",
-        "alt": "Grīdlīstes savienojums pie sienas stūra pirms noslēdzošās apdares"
-      },
-      {
-        "src": "/images/projects/gridlistu-montaza-un-suvju-apdare/02.webp",
-        "alt": "Baltas grīdlīstes stūra savienojums pie koka grīdas"
-      },
-      {
-        "src": "/images/projects/gridlistu-montaza-un-suvju-apdare/03.webp",
-        "alt": "Grīdlīstes kopskats gar sienu un telpas stūrī"
-      },
-      {
-        "src": "/images/projects/gridlistu-montaza-un-suvju-apdare/04.webp",
-        "alt": "Pabeigta balta grīdlīste gar sienu pie koka grīdas"
-      },
-      {
-        "src": "/images/projects/gridlistu-montaza-un-suvju-apdare/05.webp",
-        "alt": "Grīdlīstes savienojums un naglu vietas pirms piekrāsošanas"
-      },
-      {
-        "src": "/images/projects/gridlistu-montaza-un-suvju-apdare/06.webp",
-        "alt": "Balta grīdlīste gar sienu pie ozola toņa grīdas"
-      },
-      {
-        "src": "/images/projects/gridlistu-montaza-un-suvju-apdare/07.webp",
-        "alt": "Aizpildīta šuve starp balto grīdlīsti, sienu un grīdas segumu"
-      },
-      {
-        "src": "/images/projects/gridlistu-montaza-un-suvju-apdare/08.webp",
-        "alt": "Apstrādāts grīdlīstu stūra savienojums pie kolonnas"
-      },
-      {
-        "src": "/images/projects/gridlistu-montaza-un-suvju-apdare/09.webp",
-        "alt": "Pabeigta grīdlīstu apdare gar sienu un koka grīdu"
       }
     ]
   }
