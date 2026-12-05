@@ -1,8 +1,11 @@
-import { readFile, writeFile, mkdir } from 'node:fs/promises'
+import { copyFile, readFile, writeFile, mkdir } from 'node:fs/promises'
 import { createServer } from 'vite'
 
 const projects = JSON.parse(await readFile('public/gallery-seed.json', 'utf8')).filter(p => p.published)
 const template = await readFile('dist/index.html', 'utf8')
+// SSR keeps the source URL for the logo, so publish that URL alongside the bundled assets.
+await mkdir('dist/src/assets', { recursive: true })
+await copyFile('src/assets/logo.svg', 'dist/src/assets/logo.svg')
 const escape = value => String(value).replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
 const server = await createServer({ mode: 'production', server: { middlewareMode: true }, appType: 'custom' })
 try {
