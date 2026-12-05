@@ -165,5 +165,38 @@
         "alt": "Franču skujiņas parketa savienojums pie sliekšņa"
       }
     ]
+  },
+  {
+    "id": "gridlistu-montaza-un-suvju-apdare",
+    "title": "Grīdlīstu montāža un šuvju apdare",
+    "summary": "Baltu grīdlīstu montāža ar aizpildītām ēnas šuvēm un rūpīgi apstrādātiem savienojumiem.",
+    "description": "Klients vēlējās aizpildīt ēnas šuves gan starp grīdlīsti un sienu, gan starp grīdlīsti un grīdas segumu. Pēc grīdlīstu montāžas apstrādātas un piekrāsotas savienojumu un naglu vietas, lai iegūtu vienmērīgu un glītu apdari. Attēlos redzami stūru savienojumi, grīdlīstu posmi un apdares detaļas pie ozola toņa grīdas.",
+    "categories": [
+      "Grīdlīstes"
+    ],
+    "published": true,
+    "cover": "/images/projects/gridlistu-montaza-un-suvju-apdare/04.webp",
+    "photos": [
+      {
+        "src": "/images/projects/gridlistu-montaza-un-suvju-apdare/01.webp",
+        "alt": "Grīdlīstes savienojums pie sienas stūra pirms noslēdzošās apdares"
+      },
+      {
+        "src": "/images/projects/gridlistu-montaza-un-suvju-apdare/02.webp",
+        "alt": "Baltas grīdlīstes stūra savienojums pie koka grīdas"
+      },
+      {
+        "src": "/images/projects/gridlistu-montaza-un-suvju-apdare/03.webp",
+        "alt": "Grīdlīstes kopskats gar sienu un telpas stūrī"
+      },
+      {
+        "src": "/images/projects/gridlistu-montaza-un-suvju-apdare/04.webp",
+        "alt": "Pabeigta balta grīdlīste gar sienu pie koka grīdas"
+      },
+      {
+        "src": "/images/projects/gridlistu-montaza-un-suvju-apdare/05.webp",
+        "alt": "Grīdlīstes savienojums un naglu vietas pirms piekrāsošanas"
+      }
+    ]
   }
 ]
