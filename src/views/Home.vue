@@ -27,47 +27,32 @@
       </router-link>
     </div>
 
-    <section class="bg-[#242321] py-24 text-white">
+    <section aria-labelledby="process-title" class="bg-[#F5F1EA] py-14 sm:py-18 lg:py-20">
       <div class="mx-auto max-w-7xl px-5 lg:px-8">
-        <div class="reveal max-w-2xl">
-          <p class="eyebrow">No pamatnes līdz rezultātam</p>
-          <h2 class="section-title">Kvalitāte slēpjas tajā,<br />ko pēc tam vairs neredz.</h2>
-        </div>
+        <h2 id="process-title" class="section-title max-w-3xl">
+          Kvalitāte slēpjas tajā,<br class="hidden sm:block" />
+          ko pēc tam vairs neredz.
+        </h2>
 
-        <div class="mt-14 grid gap-10 lg:grid-cols-[1.15fr_.85fr] lg:items-start">
-          <div
-            class="process-image sticky top-24 hidden self-start overflow-hidden rounded-[1.5rem] bg-[#3a3834] lg:block"
-          >
+        <div class="mt-8 grid gap-5 lg:mt-10 lg:grid-cols-[1.2fr_1fr]">
+          <div class="relative hidden min-h-96 overflow-hidden rounded-2xl bg-[#EAE2D5] lg:block">
             <img
               :src="currentStep.image"
               :alt="currentStep.title"
               width="1448"
               height="1086"
+              loading="lazy"
               decoding="async"
-              class="aspect-[4/3] max-h-[calc(100dvh-7rem)] w-full object-cover"
+              class="absolute inset-0 h-full w-full object-cover"
             />
-            <div
-              class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"
-            ></div>
-            <div class="absolute bottom-0 left-0 p-7 sm:p-10">
-              <span class="text-xs font-bold uppercase tracking-[.24em] text-[#D2AF8A]">{{
-                currentStep.number
-              }}</span>
-              <p class="mt-2 text-2xl font-semibold sm:text-3xl">{{ currentStep.title }}</p>
-            </div>
           </div>
 
-          <div ref="processSteps" class="space-y-4">
-            <article
+          <ol class="grid gap-3">
+            <li
               v-for="(step, index) in steps"
               :key="step.number"
-              :data-step="index"
-              class="process-step lg:min-h-[60vh] rounded-2xl border p-6 transition-all duration-500 sm:p-8"
-              :class="
-                activeStep === index
-                  ? 'border-[#A47D58] bg-white/8'
-                  : 'border-white/10 bg-white/[.025] lg:opacity-55'
-              "
+              class="relative rounded-2xl border border-[#D8CDBD] p-4 sm:px-6 sm:py-4 lg:transition-colors"
+              :class="{ 'lg:border-[#A3824B] lg:bg-[#EDE3D2]': activeStep === index }"
             >
               <img
                 :src="step.image"
@@ -76,15 +61,26 @@
                 height="1086"
                 loading="lazy"
                 decoding="async"
-                class="mb-6 aspect-[4/3] w-full rounded-xl object-cover lg:hidden"
+                class="mb-4 aspect-video w-full rounded-xl object-cover lg:hidden"
               />
-              <span class="text-xs font-bold tracking-[.22em] text-[#C9A47D]">{{
-                step.number
-              }}</span>
-              <h3 class="mt-5 text-2xl font-semibold">{{ step.title }}</h3>
-              <p class="mt-3 max-w-md leading-7 text-white/60">{{ step.text }}</p>
-            </article>
-          </div>
+              <h3 class="text-lg font-semibold leading-snug sm:text-xl">
+                <span class="lg:hidden">
+                  <span class="mr-3 font-bold text-[#805F30]">{{ step.number }}</span>
+                  {{ step.title }}
+                </span>
+                <button
+                  type="button"
+                  :aria-pressed="activeStep === index"
+                  class="hidden cursor-pointer text-left after:absolute after:inset-0 after:rounded-2xl focus-visible:outline-none focus-visible:after:ring-2 focus-visible:after:ring-[#805F30] focus-visible:after:ring-offset-2 lg:inline-flex lg:gap-4"
+                  @click="activeStep = index"
+                >
+                  <span class="font-bold text-[#805F30]">{{ step.number }}</span>
+                  {{ step.title }}
+                </button>
+              </h3>
+              <p class="mt-2 text-sm leading-6 text-[#51473C] sm:text-base">{{ step.text }}</p>
+            </li>
+          </ol>
         </div>
       </div>
     </section>
@@ -192,32 +188,6 @@ import GalleryItem from '../components/GalleryItem.vue'
 import { featuredServices } from '../data/services'
 
 const activeStep = ref(0)
-const processSteps = ref<HTMLElement | null>(null)
-let processFrame = 0
-let processResizeObserver: ResizeObserver | undefined
-
-// Select from the current geometry, not the delivery order of intersection events.
-const updateActiveStep = () => {
-  processFrame = 0
-  const cards = processSteps.value?.querySelectorAll<HTMLElement>('.process-step')
-  if (!cards?.length) return
-  const focusY = window.innerHeight * 0.5
-  let nearest = 0
-  let nearestDistance = Infinity
-  cards.forEach((card, index) => {
-    const bounds = card.getBoundingClientRect()
-    const distance = Math.abs(bounds.top + bounds.height / 2 - focusY)
-    if (distance < nearestDistance) {
-      nearest = index
-      nearestDistance = distance
-    }
-  })
-  activeStep.value = nearest
-}
-
-const scheduleProcessUpdate = () => {
-  if (!processFrame) processFrame = requestAnimationFrame(updateActiveStep)
-}
 const years = ref(0)
 let observers: IntersectionObserver[] = []
 
@@ -244,11 +214,6 @@ onMounted(() => {
   )
   document.querySelectorAll('.reveal').forEach((element) => revealObserver.observe(element))
 
-  window.addEventListener('scroll', scheduleProcessUpdate, { passive: true })
-  window.addEventListener('resize', scheduleProcessUpdate)
-  processResizeObserver = new ResizeObserver(scheduleProcessUpdate)
-  if (processSteps.value) processResizeObserver.observe(processSteps.value)
-  updateActiveStep()
   const stats = document.querySelector('.stats-section')
   const statsObserver = new IntersectionObserver(([entry]) => {
     if (entry?.isIntersecting) {
@@ -261,10 +226,6 @@ onMounted(() => {
 })
 onBeforeUnmount(() => {
   observers.forEach((observer) => observer.disconnect())
-  processResizeObserver?.disconnect()
-  window.removeEventListener('scroll', scheduleProcessUpdate)
-  window.removeEventListener('resize', scheduleProcessUpdate)
-  cancelAnimationFrame(processFrame)
 })
 
 const benefits = [
